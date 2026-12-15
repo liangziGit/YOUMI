@@ -1,0 +1,56 @@
+[
+ {
+  "variant": "reserve",
+  "pattern": "single",
+  "amp": 0.25,
+  "count": 18,
+  "hits": 0,
+  "invalid": 0,
+  "contact_counts": {}
+ },
+ {
+  "variant": "reserve",
+  "pattern": "combined",
+  "amp": 0.25,
+  "count": 200,
+  "hits": 0,
+  "invalid": 0,
+  "contact_counts": {}
+ },
+ {
+  "variant": "reserve",
+  "pattern": "single",
+  "amp": 0.5,
+  "count": 18,
+  "hits": 0,
+  "invalid": 0,
+  "contact_counts": {}
+ },
+ {
+  "variant": "reserve",
+  "pattern": "combined",
+  "amp": 0.5,
+  "count": 200,
+  "hits": 0,
+  "invalid": 0,
+  "contact_counts": {}
+ },
+ {
+  "variant": "reserve",
+  "pattern": "single",
+  "amp": 1,
+  "count": 18,
+  "hits": 0,
+  "invalid": 0,
+  "contact_counts": {}
+ },
+ {
+  "variant": "reserve",
+  "pattern": "combined",
+  "amp": 1,
+  "count": 200,
+  "hits": 0,
+  "invalid": 0,
+  "contact_counts": {}
+ }
+]
