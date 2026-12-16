@@ -1,4 +1,14 @@
-# YOUMI · V32
+# YOUMI · V33
+
+[中文](README.md) · [CAD, fit and simulation packages](https://github.com/liangziGit/YOUMI/releases/tag/v33) · [Design report (Chinese)](Documentation/V33/YOUMI_V33.pdf) · [Actuator locations](BOM/V33/motors26.csv) · [Fit list](BOM/V33/fit.csv)
+
+![V32 and V33 at the same scale](Images/V33/plate-1.png)
+
+[Head and torso](Images/V33/plate-2.png) · [Back and motion views](Images/V33/plate-3.png) · [Test notes](Documentation/V33/Review.md)
+
+Rounded head, shoulder, arm, waist, knee and shoe surfaces retain the existing actuator locations. The simulated 2 kg slow walk completed, but the baseline stride and turn lost balance. For review and unpowered fit checks only.
+
+## V32
 
 [中文](README.md) · [V32 review assets](https://github.com/liangziGit/YOUMI/releases/tag/v32) · [Review PDF (Chinese)](Documentation/V32/YOUMI_V32.pdf) · [Actuator locations](BOM/V32/motors26.csv) · [Section widths](Validation/V32/sections.csv)
 

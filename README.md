@@ -1,4 +1,14 @@
-# YOUMI · V32
+# YOUMI · V33
+
+[English](README_EN.md) · [整机与试形包](https://github.com/liangziGit/YOUMI/releases/tag/v33) · [Word](Documentation/V33/YOUMI_V33.docx) · [PDF](Documentation/V33/YOUMI_V33.pdf) · [电机位置](BOM/V33/motors26.csv) · [询价 BOM](BOM/V33/RFQ.csv)
+
+![V32 与 V33 全身对照](Images/V33/plate-1.png)
+
+[头肩与胸腰](Images/V33/plate-2.png) · [背面、下蹲和慢走](Images/V33/plate-3.png) · [结构与限制](Documentation/V33/Review.md) · [30 件试形清单](BOM/V33/fit.csv)
+
+头部、圆肩、双臂、腰髋、膝盖和鞋面重塑，驱动位置不变。平地 2 kg 等效负重慢走仿真完成，原始迈步和转向控制仍失稳。仅供评审与无动力试形。
+
+## V32
 
 [English](README_EN.md) · [V32 模型和试配包](https://github.com/liangziGit/YOUMI/releases/tag/v32) · [Word](Documentation/V32/YOUMI_V32.docx) · [PDF](Documentation/V32/YOUMI_V32.pdf) · [电机位置](BOM/V32/motors26.csv) · [询价 BOM](BOM/V32/RFQ.csv)
 
