@@ -1,4 +1,12 @@
-# YOUMI · V10.9B
+# YOUMI · V28
+
+[中文](README.md) · [Download V28](https://github.com/liangziGit/YOUMI/releases/tag/v28) · [Report](Documentation/V28/YOUMI_V28.pdf) · [Drive locations](BOM/V28/motors26.csv) · [RFQ](BOM/V28/RFQ.csv)
+
+![V28 assembly and drives](Images/V28/plate-1.png)
+
+V28 reserves a 192 × 82 × 124 mm battery cavity (width, depth, height). The scanner sits 40 mm lower. Four ultrasonic modules move from the shins to the abdomen and pelvis. The model has five light board envelopes and 26 body drives. The 4.2 kg ballast case clips knee torque in simulation. This is a digital review, not a validated prototype or a build authorization.
+
+# Archive · V10.9B
 
 [中文](README.md) · [Download the review package](https://github.com/liangziGit/YOUMI/releases/tag/v10.9B) · [Report in Chinese](Documentation/YOUMI_V109B.pdf)
 

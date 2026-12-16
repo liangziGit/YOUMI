@@ -1,4 +1,16 @@
-# YOUMI · V10.9B
+# YOUMI · V28
+
+[English](README_EN.md) · [下载 V28 评审包](https://github.com/liangziGit/YOUMI/releases/tag/v28) · [Word](Documentation/V28/YOUMI_V28.docx) · [PDF](Documentation/V28/YOUMI_V28.pdf) · [26 台电机坐标](BOM/V28/motors26.csv) · [询价 BOM](BOM/V28/RFQ.csv)
+
+![V28 外壳与驱动](Images/V28/plate-1.png)
+
+后抽电池仓预留 192 × 82 × 124 mm（宽 × 深 × 高），头顶雷达下沉 40 mm，小腿一体前壳宽 80 mm，五处灯板。四枚小腿探头迁到下腹和骨盆。2.7 kg 电池工况，模型质量约 28.72 kg。
+
+[电池抽出图](Images/V28/plate-2.png) · [电机位置图](Images/V28/plate-3.png) · [配重测试](Validation/V28/packs.csv) · [模型与验证范围](Documentation/V28/Review.md)
+
+V28 为数字样机。4.2 kg 配重工况下膝指令触发仿真限幅。未实测续航、热、强度和行走，不用于直接加工、接电或采购。请从 Release 获取完整模型，历史资料不与本版混用。
+
+# 历史版本 · V10.9B
 
 [English](README_EN.md) · [下载 CAD 与完整评审包](https://github.com/liangziGit/YOUMI/releases/tag/v10.9B) · [设计报告 PDF](Documentation/YOUMI_V109B.pdf) · [质量表](BOM/mass.csv) · [关节行程](BOM/travel.csv)
 
