@@ -4,6 +4,8 @@
 
 ![V32 and V33 at the same scale](Images/V33/plate-1.png)
 
+[Exploded upper body](Images/V33/plate-4.png) · [Three finishes](Images/V33/plate-5.png) (A is the reference model. B and C change only the rendered materials.)
+
 [Head and torso](Images/V33/plate-2.png) · [Back and motion views](Images/V33/plate-3.png) · [Test notes](Documentation/V33/Review.md)
 
 Rounded head, shoulder, arm, waist, knee and shoe surfaces retain the existing actuator locations. The simulated 2 kg slow walk completed, but the baseline stride and turn lost balance. For review and unpowered fit checks only.

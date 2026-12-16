@@ -4,6 +4,8 @@
 
 ![V32 与 V33 全身对照](Images/V33/plate-1.png)
 
+[上身外壳分解](Images/V33/plate-4.png) · [三种表面处理](Images/V33/plate-5.png)（A 为评审模型，B 和 C 仅调整渲染材质）
+
 [头肩与胸腰](Images/V33/plate-2.png) · [背面、下蹲和慢走](Images/V33/plate-3.png) · [结构与限制](Documentation/V33/Review.md) · [30 件试形清单](BOM/V33/fit.csv)
 
 头部、圆肩、双臂、腰髋、膝盖和鞋面重塑，驱动位置不变。平地 2 kg 等效负重慢走仿真完成，原始迈步和转向控制仍失稳。仅供评审与无动力试形。
