@@ -1,4 +1,12 @@
-# YOUMI · V28
+# YOUMI · V29
+
+[中文](README.md) · [Download the V29 review](https://github.com/liangziGit/YOUMI/releases/tag/v29) · [Report](Documentation/V29/YOUMI_V29.pdf) · [Motor list](BOM/V29/motors26.csv) · [RFQ](BOM/V29/RFQ.csv) · [Walk data](Validation/V29/gaits.csv)
+
+![V29 upper chest and neck drive](Images/V29/plate-1.png)
+
+Two neck servos now sit inside the upper chest. Both ankle drives on each shin move up 38 mm. The scanner tilts forward 23 degrees. The 36-step simulation covers 1.58 m in 120 s on level ground. This is a digital review, not a hardware test or a build authorization. Extract the release and run `python play.py --case G38` with NumPy and MuJoCo 3.3.7.
+
+## YOUMI · V28
 
 [中文](README.md) · [Download V28](https://github.com/liangziGit/YOUMI/releases/tag/v28) · [Report](Documentation/V28/YOUMI_V28.pdf) · [Drive locations](BOM/V28/motors26.csv) · [RFQ](BOM/V28/RFQ.csv)
 

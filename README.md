@@ -1,4 +1,14 @@
-# YOUMI · V28
+# YOUMI · V29
+
+[English](README_EN.md) · [完整评审包](https://github.com/liangziGit/YOUMI/releases/tag/v29) · [Word](Documentation/V29/YOUMI_V29.docx) · [PDF](Documentation/V29/YOUMI_V29.pdf) · [26 台电机坐标](BOM/V29/motors26.csv) · [询价清单](BOM/V29/RFQ.csv)
+
+![V29 上胸舵机与颈部传动剖视图](Images/V29/plate-1.png)
+
+[高位双踝](Images/V29/plate-2.png) · [电机排布](Images/V29/plate-3.png) · [整机](Images/V29/plate-4.png) · [前倾雷达](Images/V29/plate-5.png) · [步态数据](Validation/V29/gaits.csv) · [试验与回放说明](Documentation/V29/Review.md)
+
+两台颈部舵机下移到上胸。双踝驱动各上移 38 mm，雷达前倾 23°。2.7 kg 电池工况下，平地慢步模型 120 秒前进 1.58 m，髋侧摆与膝相对仿真限幅余量 11.4% / 22.0%。仅供数字评审，实机行走、舵机传动、供电、热和强度未验证。请勿直接投产。
+
+## YOUMI · V28
 
 [English](README_EN.md) · [下载 V28 评审包](https://github.com/liangziGit/YOUMI/releases/tag/v28) · [Word](Documentation/V28/YOUMI_V28.docx) · [PDF](Documentation/V28/YOUMI_V28.pdf) · [26 台电机坐标](BOM/V28/motors26.csv) · [询价 BOM](BOM/V28/RFQ.csv)
 
