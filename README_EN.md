@@ -1,4 +1,12 @@
-# YOUMI · V31
+# YOUMI · V32
+
+[中文](README.md) · [V32 review assets](https://github.com/liangziGit/YOUMI/releases/tag/v32) · [Review PDF (Chinese)](Documentation/V32/YOUMI_V32.pdf) · [Actuator locations](BOM/V32/motors26.csv) · [Section widths](Validation/V32/sections.csv)
+
+![V31 and V32 leg shells](Images/V32/plate-1.png)
+
+Each thigh now incorporates the knee visor. At 140 mm above the floor, the shin shell narrows from 76.0 to 55.6 mm. The exposed links are unchanged. The 2 kg slow gait simulation completed, but the baseline stride and turn stopped early. Unpowered fit checks only, not approved for fabrication or operation.
+
+## V31
 
 [中文](README.md) · [V31 archive](https://github.com/liangziGit/YOUMI/releases/tag/v31) · [Design review](Documentation/V31/YOUMI_V31.pdf) · [Motor positions](BOM/V31/motors26.csv) · [Trials](Validation/V31/gaits.csv)
 

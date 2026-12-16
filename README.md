@@ -1,4 +1,14 @@
-# YOUMI · V31
+# YOUMI · V32
+
+[English](README_EN.md) · [V32 模型和试配包](https://github.com/liangziGit/YOUMI/releases/tag/v32) · [Word](Documentation/V32/YOUMI_V32.docx) · [PDF](Documentation/V32/YOUMI_V32.pdf) · [电机位置](BOM/V32/motors26.csv) · [询价 BOM](BOM/V32/RFQ.csv)
+
+![V31 与 V32 腿部对比](Images/V32/plate-1.png)
+
+[四件壳体与踝部开口](Images/V32/plate-2.png) · [站立、下蹲和慢走](Images/V32/plate-3.png) · [试配与限制](Documentation/V32/Review.md) · [截面对比](Validation/V32/sections.csv)
+
+大腿与膝前护片合并，小腿在离地 140 mm 处由 76.0 收到 55.6 mm，后连杆不变。2 kg 等效负重慢走仿真完成，直接迈步和转向基线仍失败。仅供无动力试配，未放行加工。
+
+## V31
 
 [English](README_EN.md) · [V31 评审包](https://github.com/liangziGit/YOUMI/releases/tag/v31) · [Word](Documentation/V31/YOUMI_V31.docx) · [PDF](Documentation/V31/YOUMI_V31.pdf) · [26 个驱动位置](BOM/V31/motors26.csv) · [询价 BOM](BOM/V31/RFQ.csv)
 
