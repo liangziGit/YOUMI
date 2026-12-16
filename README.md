@@ -1,4 +1,14 @@
-# YOUMI · V30
+# YOUMI · V31
+
+[English](README_EN.md) · [V31 评审包](https://github.com/liangziGit/YOUMI/releases/tag/v31) · [Word](Documentation/V31/YOUMI_V31.docx) · [PDF](Documentation/V31/YOUMI_V31.pdf) · [26 个驱动位置](BOM/V31/motors26.csv) · [询价 BOM](BOM/V31/RFQ.csv)
+
+![两列齿轮与颈顶差动](Images/V31/plate-2.png)
+
+[整机与膝盖](Images/V31/plate-1.png) · [电池与计算模块](Images/V31/plate-3.png) · [负重与温升估计](Images/V31/plate-4.png) · [台架和回放说明](Documentation/V31/Review.md)
+
+导管内径 16 mm，双列直齿减速，颈顶锥齿差动。2 kg 与 4 kg 等效负重各完成 36 步仿真；12 N 单脚支撑侧推失败。仅限无动力试配，未放行生产。
+
+## V30
 
 [English](README_EN.md) · [V30 评审包](https://github.com/liangziGit/YOUMI/releases/tag/v30) · [Word](Documentation/V30/YOUMI_V30.docx) · [PDF](Documentation/V30/YOUMI_V30.pdf) · [电机位置](BOM/V30/motors26.csv) · [询价 BOM](BOM/V30/RFQ.csv)
 

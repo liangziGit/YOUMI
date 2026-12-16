@@ -1,0 +1,12 @@
+﻿kind,part,intersection_mm3
+rear_access,broad_phase_test,0
+rear_access,V29_shell,0.0
+flat_pull,broad_phase_test,0
+flat_pull,V29_shell,0.0
+max_flat,broad_phase_test,0
+max_flat,V29_shell,0.0
+max_flat,V28_hatch,0.0
+max_pull,broad_phase_test,0
+max_pull,V29_shell,0.0
+bay,broad_phase_test,0
+bay,V29_shell,0.0

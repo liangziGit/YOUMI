@@ -1,4 +1,12 @@
-# YOUMI · V30
+# YOUMI · V31
+
+[中文](README.md) · [V31 archive](https://github.com/liangziGit/YOUMI/releases/tag/v31) · [Design review](Documentation/V31/YOUMI_V31.pdf) · [Motor positions](BOM/V31/motors26.csv) · [Trials](Validation/V31/gaits.csv)
+
+![V31 geared neck](Images/V31/plate-2.png)
+
+Two geared branches, a 16 mm cable bore and separate hand-fit fixtures. The floating-base model completed 36 slow steps at both 2 kg and 4 kg of added mass. Lateral 12 N disturbances failed. This is not a hardware test or production release.
+
+## V30
 
 [中文](README.md) · [V30 review archive](https://github.com/liangziGit/YOUMI/releases/tag/v30) · [Report](Documentation/V30/YOUMI_V30.pdf) · [Motor positions](BOM/V30/motors26.csv) · [Validation](Validation/V30/gaits.csv)
 
