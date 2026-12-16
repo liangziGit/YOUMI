@@ -1,4 +1,12 @@
-# YOUMI · V29
+# YOUMI · V30
+
+[中文](README.md) · [V30 review archive](https://github.com/liangziGit/YOUMI/releases/tag/v30) · [Report](Documentation/V30/YOUMI_V30.pdf) · [Motor positions](BOM/V30/motors26.csv) · [Validation](Validation/V30/gaits.csv)
+
+![V30 neck differential](Images/V30/plate-2.png)
+
+The two fixed servos straddle the chest roof. This digital prototype has in-line ankle drives and 7 mm clearance between the maximum battery envelope and the M.2 card. The 36-step simulation with a 1 kg payload is a slow, level-ground test only. Not released for fabrication.
+
+## V29
 
 [中文](README.md) · [Download the V29 review](https://github.com/liangziGit/YOUMI/releases/tag/v29) · [Report](Documentation/V29/YOUMI_V29.pdf) · [Motor list](BOM/V29/motors26.csv) · [RFQ](BOM/V29/RFQ.csv) · [Walk data](Validation/V29/gaits.csv)
 

@@ -1,4 +1,14 @@
-# YOUMI · V29
+# YOUMI · V30
+
+[English](README_EN.md) · [V30 评审包](https://github.com/liangziGit/YOUMI/releases/tag/v30) · [Word](Documentation/V30/YOUMI_V30.docx) · [PDF](Documentation/V30/YOUMI_V30.pdf) · [电机位置](BOM/V30/motors26.csv) · [询价 BOM](BOM/V30/RFQ.csv)
+
+![整机与腿部](Images/V30/plate-1.png)
+
+[颈顶差动](Images/V30/plate-2.png) · [直列双踝](Images/V30/plate-3.png) · [负重步态](Images/V30/plate-4.png) · [试验记录与回放说明](Documentation/V30/Review.md)
+
+两台固定舵机跨胸颈交界，线束后置，转角受限。最大电池包络到 M.2 卡为 7 mm。双手共 1 kg 的平地仿真完成 36 步，整机未获加工放行。
+
+## V29
 
 [English](README_EN.md) · [完整评审包](https://github.com/liangziGit/YOUMI/releases/tag/v29) · [Word](Documentation/V29/YOUMI_V29.docx) · [PDF](Documentation/V29/YOUMI_V29.pdf) · [26 台电机坐标](BOM/V29/motors26.csv) · [询价清单](BOM/V29/RFQ.csv)
 
