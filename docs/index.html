@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YOUMI 设计档案 · 人形机器人</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="icons.js"></script>
+<script defer src="versions.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#compare"><span class="mark"><i></i><i></i></span>YOUMI</a>
+<div class="brandlabel">设计档案</div>
+<nav><a href="#compare" data-page="compare">版本对比</a><a href="#files" data-page="files">资料下载</a></nav>
+<a class="git" href="https://github.com/liangziGit/YOUMI" target="_blank" rel="noopener">GitHub <i data-icon="ArrowUpRight"></i></a>
+</div></header>
+<main class="wrap">
+<section id="comparison">
+<div class="title"><h1>外壳设计对比</h1>
+<div class="switch"><button id="pair"><i data-icon="Columns2"></i>并排</button><button id="overlay"><i data-icon="SquareSplitHorizontal"></i>叠图</button></div>
+<button id="full" class="square" title="放大对比" aria-label="放大对比"><i data-icon="Maximize2"></i></button>
+</div>
+<div class="layout">
+<div id="gallery">
+<div class="selectors">
+<label><span class="badge">A</span><select id="left" aria-label="左侧版本"></select><i data-icon="ChevronDown"></i></label>
+<button id="swap" title="交换版本" aria-label="交换版本"><i data-icon="ArrowLeftRight"></i></button>
+<label><span class="badge b">B</span><select id="right" aria-label="右侧版本"></select><i data-icon="ChevronDown"></i></label>
+</div>
+<div id="images"></div>
+<div id="views" aria-label="对比视角"></div>
+</div>
+<aside>
+<div id="stats"></div>
+<div id="details"></div>
+<a class="primary" href="#files" id="openFiles"><i data-icon="FolderDown"></i><span></span><i data-icon="ArrowRight"></i></a>
+</aside>
+</div>
+</section>
+<section id="downloads" hidden>
+<div class="title"><h1>资料下载</h1><span id="count"></span></div>
+<div id="library"></div>
+</section>
+<footer><span>YOUMI Robotics</span>数字样机评审资料，仅供设计验证与试装。</footer>
+</main>
+<dialog id="zoom" aria-label="放大对比">
+<div class="ztop"><strong id="zname"></strong><button id="close" aria-label="关闭" title="关闭"><i data-icon="X"></i></button></div>
+<div id="zoomImgs"></div>
+<div class="zfoot"><button id="prev" title="上一视角" aria-label="上一视角"><i data-icon="ChevronLeft"></i></button><span></span><button id="next" title="下一视角" aria-label="下一视角"><i data-icon="ChevronRight"></i></button></div>
+</dialog>
+</body>
+</html>

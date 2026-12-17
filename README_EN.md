@@ -1,4 +1,10 @@
-# YOUMI · V33
+# YOUMI · V35
+
+[Compare V33–V35](https://liangzigit.github.io/YOUMI/) · [V35 report (Chinese)](Documentation/V35/YOUMI_V35.pdf) · [CAD and simulation](Models/V35/) · [Motor positions and BOM](BOM/V35/)
+
+Engineering review only. The slow 2 kg payload simulation completed 36 steps. Baseline stepping and turning stopped early. Elbow, knee and guard clearances need physical tests.
+
+## V33
 
 [中文](README.md) · [CAD, fit and simulation packages](https://github.com/liangziGit/YOUMI/releases/tag/v33) · [Design report (Chinese)](Documentation/V33/YOUMI_V33.pdf) · [Actuator locations](BOM/V33/motors26.csv) · [Fit list](BOM/V33/fit.csv)
 
