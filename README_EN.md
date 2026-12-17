@@ -1,6 +1,6 @@
-# YOUMI · V35
+# YOUMI · V36
 
-[Compare V33–V35](https://liangzigit.github.io/YOUMI/) · [V35 report (Chinese)](Documentation/V35/YOUMI_V35.pdf) · [CAD and simulation](Models/V35/) · [Motor positions and BOM](BOM/V35/)
+[Compare V33–V36](https://liangzigit.github.io/YOUMI/) · [V36 report (Chinese)](Documentation/V36/YOUMI_V36.pdf) · [CAD and simulation](Models/V36/) · [Motor positions and BOM](BOM/V36/)
 
 Engineering review only. The slow 2 kg payload simulation completed 36 steps. Baseline stepping and turning stopped early. Elbow, knee and guard clearances need physical tests.
 

@@ -2,18 +2,21 @@ const $=s=>document.querySelector(s);
 const icons=name=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+paths[name].map(([tag,attrs])=>'<'+tag+' '+Object.entries(attrs).map(([k,v])=>k+'="'+v+'"').join(' ')+'/>').join('')+'</svg>';
 document.querySelectorAll('[data-icon]').forEach(i=>i.outerHTML=icons(i.dataset.icon));
 const edition={
+  36:['透光一体壳','头顶圆孔收边，颈腰采用 TPU 浅褶护套。双臂和胸前改为大面积透光壳。','肩、髋连接加宽，肘部加强片移到外侧。每侧小腿由三件合成一件，杆系抽样间隙最小 3.25 mm。','较 V35 增重 251 g，重心降低 0.78 mm。材料等级仍需承载试验确认。'],
   33:['圆润基线','圆角竖屏和弧形胸板，保留独立的雷达底座。','上臂、前臂的灯板与灯窗采用外置凸台。','肩、髋为平底支座，小腿后侧开放。'],
   34:['曲面嵌光','内屏后移 12 mm，烟透曲面从额头收至下颌，雷达围座融入后脑。','深度相机内收 20 mm，站立抽样未发现自遮挡。','四处臂灯改为随形透光窗，胸灯内嵌，电路板可拆。'],
   35:['关节包覆','沿用 V34 曲面脸与嵌光，肩、髋两侧削去外挑角，肘部增加护弧和套口。','膝内侧与大腿连成曲面，小腿新增 1.4 mm 可拆后罩。','肩座减重约 51 g／对，增加后罩等结构后，整机仍比 V33 轻约 28 g。']
 };
 const views={beauty:'上身',rest:'整机',face:'头肩',front33:'正面',side33:'侧面',back:'背面',crouch:'下蹲',stride:'迈步',frame:'骨架',transparent:'透视'};
-const keys=Object.keys(views);
+const common=Object.keys(views);
+Object.assign(views,{arm:'臂侧',shins:'小腿',crown:'头顶'});
+let keys=common,lime=false;
 const repo='https://github.com/liangziGit/YOUMI';
 const local=location.protocol==='file:';
-const path=(v,k)=>'media/'+v+'-'+k+'.webp';
+const path=(v,k)=>'media/'+v+'-'+(v===36&&k==='beauty'&&lime?'lime':k)+'.webp';
 const data=id=>versions.find(x=>x.v===Number(id));
 const latest=versions.at(-1).v;
-let a=versions[0].v,b=latest,key=keys[0],overlay=false,pos=50;
+let a=versions.at(-2).v,b=latest,key=keys[0],overlay=false,pos=50;
 const compact=matchMedia('(max-width:680px)');
 function options(){
   for(const e of [$('#left'),$('#right')])e.innerHTML=versions.map(({v})=>'<option value="'+v+'">V'+v+(compact.matches?'':'　'+edition[v][0])+'</option>').join('');
@@ -22,7 +25,7 @@ function options(){
 function images(target){
   target.classList.toggle('over',overlay);
   target.style.setProperty('--pct',pos+'%');
-  target.innerHTML=[a,b].map((v,i)=>'<div class="shot '+(['face','beauty'].includes(key)?'':'ground')+'"><img src="'+path(v,key)+'" alt="V'+v+' '+views[key]+'"><span class="tag">'+(i?'B':'A')+'  ·  V'+v+'</span></div>').join('')+
+  target.innerHTML=[a,b].map((v,i)=>'<div class="shot '+(['face','beauty','arm','shins','crown'].includes(key)?'':'ground')+'"><img src="'+path(v,key)+'" alt="V'+v+' '+views[key]+'"><span class="tag">'+(i?'B':'A')+'  ·  V'+v+'</span></div>').join('')+
     (overlay?'<div class="split"><input type="range" min="0" max="100" value="'+pos+'" aria-label="叠图分界"><span>'+icons('MoveHorizontal')+'</span></div>':'');
   if(overlay)target.querySelector('input').oninput=e=>{
     pos=Number(e.target.value);
@@ -34,6 +37,8 @@ function images(target){
 }
 function selectView(k){
   key=k;
+  $('#finishes').hidden=!(a===36||b===36);
+  for(const swatch of document.querySelectorAll('#finishes button'))swatch.setAttribute('aria-pressed',(swatch.id==='lime')===lime);
   images($('#images'));
   for(const el of $('#views').children){
     const on=el.dataset.view===key;
@@ -45,6 +50,8 @@ function selectView(k){
   }
 }
 function render(){
+  keys=Math.min(a,b)>=35?[...common.slice(0,3),'crown','arm','shins',...common.slice(3)]:common;
+  if(!keys.includes(key))key=keys[0];
   options();
   for(const [n,on] of [['pair',!overlay],['overlay',overlay]]){
     $('#'+n).classList.toggle('on',on);$('#'+n).setAttribute('aria-pressed',on);
@@ -57,10 +64,13 @@ function render(){
     return '<tr><td>'+name+'</td><td>'+x.toFixed(d)+'</td><td>'+y.toFixed(d)+'</td><td>'+(delta>0?'+':'')+delta.toFixed(d)+'</td></tr>';
   }).join('')+'</tbody></table>';
   const [title,...items]=edition[b];
-  $('#details').innerHTML='<h2><span>V'+b+'</span>'+title+'</h2><ul>'+items.map(x=>'<li>'+x+'</li>').join('')+'</ul><p>平地负重 2 kg · 36 步 / 105 s<br>髋侧摆余量按仿真限幅计算，非热余量。</p><p class="warn">基线迈步与转向提前中止。'+(b===35?'肘、膝局部间隙仅 0.29 / 0.25 mm，需试装。':'前伸、屈肘时手臂会遮挡部分视野。')+'</p>';
+  $('#details').innerHTML='<h2><span>V'+b+'</span>'+title+'</h2><ul>'+items.map(x=>'<li>'+x+'</li>').join('')+'</ul><p>平地负重 2 kg · 36 步 / 105 s<br>髋侧摆余量按仿真限幅计算，非热余量。</p><p class="warn">基线迈步与转向提前中止。'+(b>=35?'肘、膝局部间隙仅 0.29 / 0.25 mm，需试装。':'前伸、屈肘时手臂会遮挡部分视野。')+'</p>';
   $('#openFiles span').textContent='下载 V'+b+' 资料';
   $('#openFiles').href='#files-'+b;
 }
+for(const swatch of document.querySelectorAll('#finishes button'))swatch.onclick=()=>{
+  lime=swatch.id==='lime';key='beauty';render();
+};
 $('#left').onchange=e=>{const n=+e.target.value;if(n===b)b=a;a=n;render()};
 $('#right').onchange=e=>{const n=+e.target.value;if(n===a)a=b;b=n;render()};
 $('#swap').onclick=()=>{[a,b]=[b,a];render()};

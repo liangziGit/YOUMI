@@ -1,13 +1,16 @@
-# YOUMI · V35
+# YOUMI · V36
 
-[三版对比与资料下载](https://liangzigit.github.io/YOUMI/) · [最新结构报告](Documentation/V35/YOUMI_V35.pdf) · [Word](Documentation/V35/YOUMI_V35.docx) · [电机位置](BOM/V35/motors26.csv) · [询价 BOM](BOM/V35/RFQ.csv)
+[四版对比与资料下载](https://liangzigit.github.io/YOUMI/) · [最新结构报告](Documentation/V36/YOUMI_V36.pdf) · [Word](Documentation/V36/YOUMI_V36.docx) · [电机位置](BOM/V36/motors26.csv) · [询价 BOM](BOM/V36/RFQ.csv)
 
 | 版本 | 结构评审 | 整机 | 试形 | 仿真 |
 | --- | --- | --- | --- | --- |
+| V36 | [透光臂壳、TPU 与一体小腿](Documentation/V36/Review.md) | [STEP](Models/V36/YOUMI-v36-body.zip) | [分件](Models/V36/YOUMI-v36-fit.zip) | [仿真包](Models/V36/YOUMI-v36-simulation.zip) |
 | V35 | [肩肘与髋膝收口、后罩](Documentation/V35/Review.md) | [STEP](Models/V35/YOUMI-v35-body.zip) | [分件](Models/V35/YOUMI-v35-fit.zip) | [仿真包](Models/V35/YOUMI-v35-simulation.zip) |
 | V34 | [曲面面罩、内收相机和嵌光](Documentation/V34/Review.md) | [STEP](Models/V34/YOUMI-v34-body.zip) | [分件](Models/V34/YOUMI-v34-fit.zip) | [仿真包](Models/V34/YOUMI-v34-simulation.zip) |
 
-![V35 头肩](docs/media/35-face.webp)
+| 冰青 | 荧光绿 |
+| --- | --- |
+| ![冰青](docs/media/36-beauty.webp) | ![荧光绿](docs/media/36-lime.webp) |
 
 数字样机未放行生产。2 kg 等效负载慢走完成 36 步；原基线迈步及转向提前中止。肘膝间隙、后罩防夹、透明件光学与紧固强度需实测。
 
