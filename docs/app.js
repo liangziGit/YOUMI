@@ -2,6 +2,7 @@ const $=s=>document.querySelector(s);
 const icons=name=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+paths[name].map(([tag,attrs])=>'<'+tag+' '+Object.entries(attrs).map(([k,v])=>k+'="'+v+'"').join(' ')+'/>').join('')+'</svg>';
 document.querySelectorAll('[data-icon]').forEach(i=>i.outerHTML=icons(i.dataset.icon));
 const edition={
+  38:['圆颈与腿部比例','面罩向两侧包覆，下颌收窄。颈部中段由 116.6 × 73.6 改为 97 × 84 mm。','大腿与小腿最宽横截面分别为 109.7 和 102.7 mm。小腿按两根连杆的高度分别收窄，抽样最小间距 2.13 mm。','沿用加强膝座和可换底垫，腿长、站距及电机轴位不变。'],
   37:['加强膝座与可换底垫','膝背板上延 44.46 mm，四点固定，双侧筋绕过安装孔。18 个抽样截面的抗弯指标均提高，承载能力待实测。','每脚 6 mm 可换橡胶垫配 2 mm TPU 衬层，四颗底面螺钉、限压套与双定位键。踝轴高度仍为 77 mm。','较 V36 增重 205 g，重心降低约 3 mm。仿真未覆盖橡胶受压、滑移与磨耗。'],
   36:['透光一体壳','头顶圆孔收边，颈腰采用 TPU 浅褶护套。双臂和胸前改为大面积透光壳。','肩、髋连接加宽，肘部加强片移到外侧。每侧小腿由三件合成一件，杆系抽样间隙最小 3.25 mm。','较 V35 增重 251 g，重心降低 0.78 mm。材料等级仍需承载试验确认。'],
   33:['圆润基线','圆角竖屏和弧形胸板，保留独立的雷达底座。','上臂、前臂的灯板与灯窗采用外置凸台。','肩、髋为平底支座，小腿后侧开放。'],
@@ -19,7 +20,7 @@ const local=location.protocol==='file:';
 const path=(v,k)=>'media/'+v+'-'+(v>=36&&k==='beauty'&&lime?'lime':k)+'.webp';
 const data=id=>versions.find(x=>x.v===Number(id));
 const latest=versions.at(-1).v;
-let a=versions.at(-2).v,b=latest,key='bracket',overlay=false,pos=50;
+let a=versions.at(-2).v,b=latest,key='rest',overlay=false,pos=50;
 const compact=matchMedia('(max-width:680px)');
 function options(){
   for(const e of [$('#left'),$('#right')])e.innerHTML=versions.map(({v})=>'<option value="'+v+'">V'+v+(compact.matches?'':'　'+edition[v][0])+'</option>').join('');
@@ -54,7 +55,7 @@ function selectView(k){
 }
 function render(){
   keys=Math.min(a,b)>=35?[...common.slice(0,3),'crown','arm','shins',...common.slice(3)]:common;
-  if(Math.min(a,b)>=36)keys=[...Object.keys(service),...keys];
+  if(Math.min(a,b)>=36)keys=[...keys,...Object.keys(service)];
   if(!keys.includes(key))key=keys[0];
   options();
   for(const [n,on] of [['pair',!overlay],['overlay',overlay]]){
@@ -100,7 +101,7 @@ function links(v){
   const base=local?'../':'https://raw.githubusercontent.com/liangziGit/YOUMI/main/';
   const bom=base+'BOM/V'+v+'/',doc=base+'Documentation/V'+v+'/YOUMI_V'+v;
   const model=(v===33?repo+'/releases/download/v33/':base+'Models/V'+v+'/')+'YOUMI-v'+v+'-';
-  return [['结构报告 · PDF','FileText',doc+'.pdf'],['设计文档 · Word','FileText',doc+'.docx'],['整机 STEP','Box',model+'body.zip'],['试形分件 · STL','Layers',model+'fit.zip'],['电机位置 · CSV','Table2',bom+'motors26.csv'],['询价 BOM · CSV','Table2',bom+'RFQ.csv'],['仿真数据包','Activity',model+'simulation.zip'],['试形清单 · CSV','Table2',bom+'fit.csv']].map(([label,icon,url])=>'<a href="'+url+'" '+(local&&!url.startsWith('https:')?'download':'target="_blank" rel="noopener"')+'>'+icons(icon)+label+icons('ArrowDownToLine')+'</a>').join('');
+  return [...(v===38?[['整机三视图 · PNG','Image',doc+'_views.png']]:[]),['结构报告 · PDF','FileText',doc+'.pdf'],['设计文档 · Word','FileText',doc+'.docx'],['整机 STEP','Box',model+'body.zip'],['试形分件 · STL','Layers',model+'fit.zip'],['电机位置 · CSV','Table2',bom+'motors26.csv'],['询价 BOM · CSV','Table2',bom+'RFQ.csv'],['仿真数据包','Activity',model+'simulation.zip'],['试形清单 · CSV','Table2',bom+'fit.csv']].map(([label,icon,url])=>'<a href="'+url+'" '+(local&&!url.startsWith('https:')?'download':'target="_blank" rel="noopener"')+'>'+icons(icon)+label+icons('ArrowDownToLine')+'</a>').join('');
 }
 function route(){
   const files=location.hash.startsWith('#files');
