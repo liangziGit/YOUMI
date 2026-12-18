@@ -46,5 +46,13 @@ const versions = [
     "parts": 354,
     "hip": 17.93,
     "margin": 10.4
+  },
+  {
+    "v": 39,
+    "mass": 28.6578,
+    "center": 723.99,
+    "parts": 350,
+    "hip": 17.92,
+    "margin": 10.4
   }
 ];

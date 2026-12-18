@@ -2,6 +2,7 @@ const $=s=>document.querySelector(s);
 const icons=name=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+paths[name].map(([tag,attrs])=>'<'+tag+' '+Object.entries(attrs).map(([k,v])=>k+'="'+v+'"').join(' ')+'/>').join('')+'</svg>';
 document.querySelectorAll('[data-icon]').forEach(i=>i.outerHTML=icons(i.dataset.icon));
 const edition={
+  39:['渐收腿壳与低位电池舱','大腿向膝部渐收，胫壳上翻，肘座两侧收圆。TPU 领口延至 Z1200。','电池下移 2.46 mm，Orin 下移 55 mm。胸前相机退入 13 mm，麦克风只留声孔。','另测 48 步慢走，髋侧摆峰值 17.49 N·m。胸部侧推 20 N 时超差中止。'],
   38:['圆颈与腿部比例','面罩向两侧包覆，下颌收窄。颈部中段由 116.6 × 73.6 改为 97 × 84 mm。','大腿与小腿最宽横截面分别为 109.7 和 102.7 mm。小腿按两根连杆的高度分别收窄，抽样最小间距 2.13 mm。','沿用加强膝座和可换底垫，腿长、站距及电机轴位不变。'],
   37:['加强膝座与可换底垫','膝背板上延 44.46 mm，四点固定，双侧筋绕过安装孔。18 个抽样截面的抗弯指标均提高，承载能力待实测。','每脚 6 mm 可换橡胶垫配 2 mm TPU 衬层，四颗底面螺钉、限压套与双定位键。踝轴高度仍为 77 mm。','较 V36 增重 205 g，重心降低约 3 mm。仿真未覆盖橡胶受压、滑移与磨耗。'],
   36:['透光一体壳','头顶圆孔收边，颈腰采用 TPU 浅褶护套。双臂和胸前改为大面积透光壳。','肩、髋连接加宽，肘部加强片移到外侧。每侧小腿由三件合成一件，杆系抽样间隙最小 3.25 mm。','较 V35 增重 251 g，重心降低 0.78 mm。材料等级仍需承载试验确认。'],
@@ -101,7 +102,7 @@ function links(v){
   const base=local?'../':'https://raw.githubusercontent.com/liangziGit/YOUMI/main/';
   const bom=base+'BOM/V'+v+'/',doc=base+'Documentation/V'+v+'/YOUMI_V'+v;
   const model=(v===33?repo+'/releases/download/v33/':base+'Models/V'+v+'/')+'YOUMI-v'+v+'-';
-  return [...(v===38?[['整机三视图 · PNG','Image',doc+'_views.png']]:[]),['结构报告 · PDF','FileText',doc+'.pdf'],['设计文档 · Word','FileText',doc+'.docx'],['整机 STEP','Box',model+'body.zip'],['试形分件 · STL','Layers',model+'fit.zip'],['电机位置 · CSV','Table2',bom+'motors26.csv'],['询价 BOM · CSV','Table2',bom+'RFQ.csv'],['仿真数据包','Activity',model+'simulation.zip'],['试形清单 · CSV','Table2',bom+'fit.csv']].map(([label,icon,url])=>'<a href="'+url+'" '+(local&&!url.startsWith('https:')?'download':'target="_blank" rel="noopener"')+'>'+icons(icon)+label+icons('ArrowDownToLine')+'</a>').join('');
+  return [...(v===39?[['胸腔剖面 · PNG','Image',base+'Documentation/V39/section.png'],['电机接口核对 · CSV','Table2',bom+'interface.csv']]:[]),...(v>=38?[['整机三视图 · PNG','Image',doc+'_views.png']]:[]),['结构报告 · PDF','FileText',doc+'.pdf'],['设计文档 · Word','FileText',doc+'.docx'],['整机 STEP','Box',model+'body.zip'],['试形分件 · STL','Layers',model+'fit.zip'],['电机位置 · CSV','Table2',bom+'motors26.csv'],['询价 BOM · CSV','Table2',bom+'RFQ.csv'],['仿真数据包','Activity',model+'simulation.zip'],['试形清单 · CSV','Table2',bom+'fit.csv']].map(([label,icon,url])=>'<a href="'+url+'" '+(local&&!url.startsWith('https:')?'download':'target="_blank" rel="noopener"')+'>'+icons(icon)+label+icons('ArrowDownToLine')+'</a>').join('');
 }
 function route(){
   const files=location.hash.startsWith('#files');

@@ -1,22 +1,23 @@
-# YOUMI · V38
+# YOUMI · V39
 
-[六版对比与资料下载](https://liangzigit.github.io/YOUMI/) · [最新结构报告](Documentation/V38/YOUMI_V38.pdf) · [Word](Documentation/V38/YOUMI_V38.docx) · [电机位置](BOM/V38/motors26.csv) · [询价 BOM](BOM/V38/RFQ.csv) · [高清三视图](Documentation/V38/YOUMI_V38_views.png)
+[七版对比与资料下载](https://liangzigit.github.io/YOUMI/) · [最新结构报告](Documentation/V39/YOUMI_V39.pdf) · [Word](Documentation/V39/YOUMI_V39.docx) · [电机位置](BOM/V39/motors26.csv) · [询价 BOM](BOM/V39/RFQ.csv) · [高清三视图](Documentation/V39/YOUMI_V39_views.png) · [胸腔剖面](Documentation/V39/section.png)
 
 | 版本 | 结构评审 | 整机 | 试形 | 仿真 |
 | --- | --- | --- | --- | --- |
+| V39 | [渐收腿壳与低位电池舱](Documentation/V39/Review.md) | [STEP](Models/V39/YOUMI-v39-body.zip) | [分件](Models/V39/YOUMI-v39-fit.zip) | [仿真包](Models/V39/YOUMI-v39-simulation.zip) |
 | V38 | [圆颈与腿型](Documentation/V38/Review.md) | [STEP](Models/V38/YOUMI-v38-body.zip) | [分件](Models/V38/YOUMI-v38-fit.zip) | [仿真包](Models/V38/YOUMI-v38-simulation.zip) |
 | V37 | [膝座加强与底垫快换](Documentation/V37/Review.md) | [STEP](Models/V37/YOUMI-v37-body.zip) | [分件](Models/V37/YOUMI-v37-fit.zip) | [仿真包](Models/V37/YOUMI-v37-simulation.zip) |
 | V36 | [透光臂壳、TPU 与一体小腿](Documentation/V36/Review.md) | [STEP](Models/V36/YOUMI-v36-body.zip) | [分件](Models/V36/YOUMI-v36-fit.zip) | [仿真包](Models/V36/YOUMI-v36-simulation.zip) |
 | V35 | [肩肘与髋膝收口、后罩](Documentation/V35/Review.md) | [STEP](Models/V35/YOUMI-v35-body.zip) | [分件](Models/V35/YOUMI-v35-fit.zip) | [仿真包](Models/V35/YOUMI-v35-simulation.zip) |
 | V34 | [曲面面罩、内收相机和嵌光](Documentation/V34/Review.md) | [STEP](Models/V34/YOUMI-v34-body.zip) | [分件](Models/V34/YOUMI-v34-fit.zip) | [仿真包](Models/V34/YOUMI-v34-simulation.zip) |
 
-![V38 三视图](Documentation/V38/YOUMI_V38_views.png)
+![V39 三视图](Documentation/V39/YOUMI_V39_views.png)
 
 | 膝内侧固定端 | 可拆橡胶垫 |
 | --- | --- |
 | ![膝座](docs/media/37-bracket.webp) | ![可拆橡胶垫](docs/media/37-change.webp) |
 
-数字样机未放行生产。2 kg 等效负载慢走完成 36 步；原基线迈步及转向提前中止。肘膝间隙、后罩防夹、透明件光学与紧固强度需实测。
+数字样机未放行生产。2 kg 等效负载对照慢走完成 36 步；增加摆臂后完成 48 步。20 N 侧推提前停止。原基线迈步及转向提前中止。肘膝间隙、后罩防夹、透明件光学与紧固强度需实测。
 
 ## V33
 
