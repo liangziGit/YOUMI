@@ -2,6 +2,7 @@ const $=s=>document.querySelector(s);
 const icons=name=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+paths[name].map(([tag,attrs])=>'<'+tag+' '+Object.entries(attrs).map(([k,v])=>k+'="'+v+'"').join(' ')+'/>').join('')+'</svg>';
 document.querySelectorAll('[data-icon]').forEach(i=>i.outerHTML=icons(i.dataset.icon));
 const edition={
+  37:['加强膝座与可换底垫','膝背板上延 44.46 mm，四点固定，双侧筋绕过安装孔。18 个抽样截面的抗弯指标均提高，承载能力待实测。','每脚 6 mm 可换橡胶垫配 2 mm TPU 衬层，四颗底面螺钉、限压套与双定位键。踝轴高度仍为 77 mm。','较 V36 增重 205 g，重心降低约 3 mm。仿真未覆盖橡胶受压、滑移与磨耗。'],
   36:['透光一体壳','头顶圆孔收边，颈腰采用 TPU 浅褶护套。双臂和胸前改为大面积透光壳。','肩、髋连接加宽，肘部加强片移到外侧。每侧小腿由三件合成一件，杆系抽样间隙最小 3.25 mm。','较 V35 增重 251 g，重心降低 0.78 mm。材料等级仍需承载试验确认。'],
   33:['圆润基线','圆角竖屏和弧形胸板，保留独立的雷达底座。','上臂、前臂的灯板与灯窗采用外置凸台。','肩、髋为平底支座，小腿后侧开放。'],
   34:['曲面嵌光','内屏后移 12 mm，烟透曲面从额头收至下颌，雷达围座融入后脑。','深度相机内收 20 mm，站立抽样未发现自遮挡。','四处臂灯改为随形透光窗，胸灯内嵌，电路板可拆。'],
@@ -10,13 +11,15 @@ const edition={
 const views={beauty:'上身',rest:'整机',face:'头肩',front33:'正面',side33:'侧面',back:'背面',crouch:'下蹲',stride:'迈步',frame:'骨架',transparent:'透视'};
 const common=Object.keys(views);
 Object.assign(views,{arm:'臂侧',shins:'小腿',crown:'头顶'});
+const service={bracket:'背板',knee:'膝座',change:'换垫',tread:'足底'};
+Object.assign(views,service);
 let keys=common,lime=false;
 const repo='https://github.com/liangziGit/YOUMI';
 const local=location.protocol==='file:';
-const path=(v,k)=>'media/'+v+'-'+(v===36&&k==='beauty'&&lime?'lime':k)+'.webp';
+const path=(v,k)=>'media/'+v+'-'+(v>=36&&k==='beauty'&&lime?'lime':k)+'.webp';
 const data=id=>versions.find(x=>x.v===Number(id));
 const latest=versions.at(-1).v;
-let a=versions.at(-2).v,b=latest,key=keys[0],overlay=false,pos=50;
+let a=versions.at(-2).v,b=latest,key='bracket',overlay=false,pos=50;
 const compact=matchMedia('(max-width:680px)');
 function options(){
   for(const e of [$('#left'),$('#right')])e.innerHTML=versions.map(({v})=>'<option value="'+v+'">V'+v+(compact.matches?'':'　'+edition[v][0])+'</option>').join('');
@@ -25,7 +28,7 @@ function options(){
 function images(target){
   target.classList.toggle('over',overlay);
   target.style.setProperty('--pct',pos+'%');
-  target.innerHTML=[a,b].map((v,i)=>'<div class="shot '+(['face','beauty','arm','shins','crown'].includes(key)?'':'ground')+'"><img src="'+path(v,key)+'" alt="V'+v+' '+views[key]+'"><span class="tag">'+(i?'B':'A')+'  ·  V'+v+'</span></div>').join('')+
+  target.innerHTML=[a,b].map((v,i)=>'<div class="shot '+(key in service?'part':['face','beauty','arm','shins','crown'].includes(key)?'':'ground')+'"><img src="'+path(v,key)+'" alt="V'+v+' '+views[key]+'"><span class="tag">'+(i?'B':'A')+'  ·  V'+v+'</span></div>').join('')+
     (overlay?'<div class="split"><input type="range" min="0" max="100" value="'+pos+'" aria-label="叠图分界"><span>'+icons('MoveHorizontal')+'</span></div>':'');
   if(overlay)target.querySelector('input').oninput=e=>{
     pos=Number(e.target.value);
@@ -37,7 +40,7 @@ function images(target){
 }
 function selectView(k){
   key=k;
-  $('#finishes').hidden=!(a===36||b===36);
+  $('#finishes').hidden=Math.max(a,b)<36;
   for(const swatch of document.querySelectorAll('#finishes button'))swatch.setAttribute('aria-pressed',(swatch.id==='lime')===lime);
   images($('#images'));
   for(const el of $('#views').children){
@@ -51,6 +54,7 @@ function selectView(k){
 }
 function render(){
   keys=Math.min(a,b)>=35?[...common.slice(0,3),'crown','arm','shins',...common.slice(3)]:common;
+  if(Math.min(a,b)>=36)keys=[...Object.keys(service),...keys];
   if(!keys.includes(key))key=keys[0];
   options();
   for(const [n,on] of [['pair',!overlay],['overlay',overlay]]){
